@@ -12,9 +12,10 @@ Explore portrait lighting, composition, styling and reference-based edits in Eng
 - [Quiet Paris street](prompts/lifestyle-portraits.md#pictcraft-image-to-image-background-1) — Lifestyle Portraits
 - [Hand-painted anime film still](prompts/creative-portraits.md#pictcraft-image-to-image-style-transfer-1) — Creative Portraits
 
-| Professional Headshot | Paris Street Portrait | Hand-painted Portrait |
-| --- | --- | --- |
-| [![Professional headshot with navy blazer and gray background](examples/images/headshot-after.jpg)](prompts/professional-headshots.md#pictcraft-image-to-image-headshot-portrait-1) | [![Portrait on an overcast Paris street](examples/images/background-after.jpg)](prompts/lifestyle-portraits.md#pictcraft-image-to-image-background-1) | [![Hand-painted anime portrait of a woman reading](examples/images/style-after.jpg)](prompts/creative-portraits.md#pictcraft-image-to-image-style-transfer-1) |
+<table>
+<tr><th width="33%">Professional Headshot</th><th width="33%">Paris Street Portrait</th><th width="33%">Hand-painted Portrait</th></tr>
+<tr><td width="33%"><a href="prompts/professional-headshots.md#pictcraft-image-to-image-headshot-portrait-1"><img src="examples/images/headshot-after.jpg" alt="Professional headshot with navy blazer and gray background" width="260"></a></td><td width="33%"><a href="prompts/lifestyle-portraits.md#pictcraft-image-to-image-background-1"><img src="examples/images/background-after.jpg" alt="Portrait on an overcast Paris street" width="260"></a></td><td width="33%"><a href="prompts/creative-portraits.md#pictcraft-image-to-image-style-transfer-1"><img src="examples/images/style-after.jpg" alt="Hand-painted anime portrait of a woman reading" width="260"></a></td></tr>
+</table>
 
 Images by [PictCraft](https://pictcraft.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), reproduced unchanged. These are upstream examples matched to their original prompts, not independent tests. [Before/after pairs and individual credits](examples/README.md).
 
