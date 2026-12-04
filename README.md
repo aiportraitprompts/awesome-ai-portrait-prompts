@@ -9,10 +9,14 @@ Explore portrait lighting, composition, styling and reference-based edits in Eng
 ## Featured recipes
 
 - [Selfie to professional headshot](prompts/professional-headshots.md#pictcraft-image-to-image-headshot-portrait-1) — Professional Headshots
-- [Apartment Doorway Still](prompts/cinematic-portraits.md#apartment-doorway-still) — Cinematic Portraits
-- [Bamboo Shadow Wall](prompts/fashion-photography.md#bamboo-shadow-wall) — Fashion Photography
+- [Quiet Paris street](prompts/lifestyle-portraits.md#pictcraft-image-to-image-background-1) — Lifestyle Portraits
+- [Hand-painted anime film still](prompts/creative-portraits.md#pictcraft-image-to-image-style-transfer-1) — Creative Portraits
 
-No verified, redistributable example images are available in this release. See the [image policy](examples/README.md).
+| Professional Headshot | Paris Street Portrait | Hand-painted Portrait |
+| --- | --- | --- |
+| [![Professional headshot with navy blazer and gray background](examples/images/headshot-after.jpg)](prompts/professional-headshots.md#pictcraft-image-to-image-headshot-portrait-1) | [![Portrait on an overcast Paris street](examples/images/background-after.jpg)](prompts/lifestyle-portraits.md#pictcraft-image-to-image-background-1) | [![Hand-painted anime portrait of a woman reading](examples/images/style-after.jpg)](prompts/creative-portraits.md#pictcraft-image-to-image-style-transfer-1) |
+
+Images by [PictCraft](https://pictcraft.com), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), reproduced unchanged. These are upstream examples matched to their original prompts, not independent tests. [Before/after pairs and individual credits](examples/README.md).
 
 ## Quick start
 
@@ -69,7 +73,7 @@ No verified Nano Banana or FLUX mapping is present in this release; those indexe
 
 ## Sources and licenses
 
-See [SOURCES.md](SOURCES.md), [LICENSE](LICENSE) and [license notices](licenses/). MIT and CC BY 4.0 content retains its respective terms. Twenty legacy free recipes are withheld for missing redistribution evidence. Images require separate review.
+See [SOURCES.md](SOURCES.md), [LICENSE](LICENSE) and [license notices](licenses/). MIT and CC BY 4.0 content retains its respective terms. Twenty legacy free recipes are withheld for missing redistribution evidence. The included upstream images have individual [credits and license evidence](examples/README.md); other images require separate review.
 
 ## Updates
 

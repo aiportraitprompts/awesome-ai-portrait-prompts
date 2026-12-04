@@ -1,6 +1,6 @@
 # Sources and permissions
 
-Only prompt text with recorded redistribution permission is included. Source revisions are pinned; suggestions do not imply model testing.
+Only prompt text and example images with recorded redistribution permission are included. Source revisions are pinned; suggestions do not imply model testing.
 
 | Source | Entries | License | Adaptation |
 | --- | ---: | --- | --- |
@@ -16,4 +16,4 @@ Every JSON record and Markdown recipe carries attribution, a source URL, license
 
 ## Exclusions
 
-Twenty legacy free recipes lack explicit redistribution provenance and are withheld pending permission review. No premium resources are included. Existing preview media lack a separately verified redistribution record for this release and are omitted. No image-generation results are claimed.
+Twenty legacy free recipes lack explicit redistribution provenance and are withheld pending permission review. No premium resources are included. Only the six PictCraft repository-hosted example images documented in [the example gallery](examples/README.md) are redistributed. The pinned LICENSE explicitly includes repository example images. Their exact prompt pairing is documented in the pinned README; external linked posts and other preview media are excluded. Image bytes are unchanged and verified against the pinned Git blobs. These are upstream examples, not independent tests; model versions and generation settings were not provided.

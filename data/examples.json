@@ -1,0 +1,89 @@
+[
+  {
+    "prompt_id": "pictcraft-image-to-image-headshot-portrait-1",
+    "title": "Professional Headshot",
+    "author": "PictCraft",
+    "author_url": "https://pictcraft.com",
+    "copyright_notice": "Copyright (c) 2026 PictCraft (https://pictcraft.com)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/LICENSE",
+    "pairing_evidence": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/README.md",
+    "source_revision": "70d192a702a7bba6edea29fc5428318d4ecea972",
+    "changes": "Images copied byte-for-byte from the upstream repository; no cropping, retouching or regeneration.",
+    "tested_status": "upstream-example-not-independently-tested",
+    "model": null,
+    "model_version": null,
+    "settings": null,
+    "before": {
+      "path": "examples/images/headshot-before.jpg",
+      "source_url": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/assets/headshot-before.jpg",
+      "sha256": "cef5d43f3737ec7b3101c15a68bff751cfddcdb0440247a714bd030c4cc7bdf0",
+      "alt": "Casual selfie in a car"
+    },
+    "after": {
+      "path": "examples/images/headshot-after.jpg",
+      "source_url": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/assets/headshot-after.jpg",
+      "sha256": "4899b1df2692996d532fa4797c01e732a43898a132d5f61212639cd2e67fb775",
+      "alt": "Professional headshot with navy blazer and gray background"
+    }
+  },
+  {
+    "prompt_id": "pictcraft-image-to-image-background-1",
+    "title": "Paris Street Portrait",
+    "author": "PictCraft",
+    "author_url": "https://pictcraft.com",
+    "copyright_notice": "Copyright (c) 2026 PictCraft (https://pictcraft.com)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/LICENSE",
+    "pairing_evidence": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/README.md",
+    "source_revision": "70d192a702a7bba6edea29fc5428318d4ecea972",
+    "changes": "Images copied byte-for-byte from the upstream repository; no cropping, retouching or regeneration.",
+    "tested_status": "upstream-example-not-independently-tested",
+    "model": null,
+    "model_version": null,
+    "settings": null,
+    "before": {
+      "path": "examples/images/background-before.jpg",
+      "source_url": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/assets/background-before.jpg",
+      "sha256": "0841b883be953fcf93cbf825bcd649a3ef9602ddf1235abebe60a3f72882a9e1",
+      "alt": "Portrait in a living room"
+    },
+    "after": {
+      "path": "examples/images/background-after.jpg",
+      "source_url": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/assets/background-after.jpg",
+      "sha256": "9f5ebcedd431bd190d03562d8b52fcd77171913109535ff56136147cd7a37fa9",
+      "alt": "Portrait on an overcast Paris street"
+    }
+  },
+  {
+    "prompt_id": "pictcraft-image-to-image-style-transfer-1",
+    "title": "Hand-painted Portrait",
+    "author": "PictCraft",
+    "author_url": "https://pictcraft.com",
+    "copyright_notice": "Copyright (c) 2026 PictCraft (https://pictcraft.com)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/LICENSE",
+    "pairing_evidence": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/README.md",
+    "source_revision": "70d192a702a7bba6edea29fc5428318d4ecea972",
+    "changes": "Images copied byte-for-byte from the upstream repository; no cropping, retouching or regeneration.",
+    "tested_status": "upstream-example-not-independently-tested",
+    "model": null,
+    "model_version": null,
+    "settings": null,
+    "before": {
+      "path": "examples/images/style-before.jpg",
+      "source_url": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/assets/style-before.jpg",
+      "sha256": "7fb47bd47bd607684cf84c1fd6f1f5f927aa731fee62e17a3194469cf0946f86",
+      "alt": "Woman reading in a bookshop cafe"
+    },
+    "after": {
+      "path": "examples/images/style-after.jpg",
+      "source_url": "https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/assets/style-after.jpg",
+      "sha256": "c88cf4fd08621017351c36c945c32f35a66fe1bbe5fe761f8d9469c88b21e219",
+      "alt": "Hand-painted anime portrait of a woman reading"
+    }
+  }
+]

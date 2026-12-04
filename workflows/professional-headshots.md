@@ -41,4 +41,4 @@ No aspect ratio is specified in the source record; choose a crop appropriate to 
 
 ## Source and license
 
-Prompt by [PictCraft](https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/prompts.json), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 PictCraft (https://pictcraft.com). Original English prompt retained; adult/authorized-reference usage instruction prepended. No images copied. Workflow instructions are new editorial guidance, licensed CC BY 4.0; they are not upstream testing results.
+Prompt by [PictCraft](https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/prompts.json), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Copyright (c) 2026 PictCraft (https://pictcraft.com). Original English prompt retained; adult/authorized-reference usage instruction prepended. Prompt text adaptation only; separately attributed upstream example images are redistributed unchanged. Workflow instructions are new editorial guidance, licensed CC BY 4.0; they are not upstream testing results.

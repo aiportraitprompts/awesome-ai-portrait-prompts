@@ -26,11 +26,17 @@ Use only fictional adults or reference photos of adults you are authorized to ed
 Turn this selfie into a professional LinkedIn headshot: navy blazer over a white shirt, plain soft grey background, soft front light, head and shoulders, looking at the camera. Keep the face exactly the same.
 ```
 
+### Upstream example
+
+![Professional headshot with navy blazer and gray background](../examples/images/headshot-after.jpg)
+
+[Before/after and image credit](../examples/README.md#pictcraft-image-to-image-headshot-portrait-1) · PictCraft, CC BY 4.0. Not independently tested; model and settings unspecified.
+
 **Source:** [PictCraft](https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/prompts.json) · Original ID: image-to-image/headshot-portrait/1
 
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Copyright (c) 2026 PictCraft (https://pictcraft.com)
 
-**Changes:** Original English prompt retained; adult/authorized-reference usage instruction prepended. No images copied.
+**Changes:** Original English prompt retained; adult/authorized-reference usage instruction prepended. Prompt text adaptation only; separately attributed upstream example images are redistributed unchanged.
 
 [License notices](../SOURCES.md)
 

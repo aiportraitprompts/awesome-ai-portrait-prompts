@@ -543,11 +543,17 @@ Use only fictional adults or reference photos of adults you are authorized to ed
 Replace the background with a quiet Paris street on an overcast morning. Match the light on the person to the soft, cool daylight. Keep the person unchanged.
 ```
 
+### Upstream example
+
+![Portrait on an overcast Paris street](../examples/images/background-after.jpg)
+
+[Before/after and image credit](../examples/README.md#pictcraft-image-to-image-background-1) · PictCraft, CC BY 4.0. Not independently tested; model and settings unspecified.
+
 **Source:** [PictCraft](https://github.com/vicmini/awesome-image-to-image-prompts/blob/70d192a702a7bba6edea29fc5428318d4ecea972/prompts.json) · Original ID: image-to-image/background/1
 
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Copyright (c) 2026 PictCraft (https://pictcraft.com)
 
-**Changes:** Original English prompt retained; adult/authorized-reference usage instruction prepended. No images copied.
+**Changes:** Original English prompt retained; adult/authorized-reference usage instruction prepended. Prompt text adaptation only; separately attributed upstream example images are redistributed unchanged.
 
 [License notices](../SOURCES.md)
 
