@@ -66,7 +66,7 @@ No verified Nano Banana or FLUX mapping is present in this release; those indexe
 
 ## JSON download
 
-[Browse the JSON dataset](data/prompts.json) or [download raw JSON](https://raw.githubusercontent.com/bluescorpio/awesome-ai-portrait-prompts/main/data/prompts.json). Missing metadata is null; supported_models is empty until compatibility is verified; suggested_models retains unverified editorial labels. Each entry includes its own license and source.
+[Browse the JSON dataset](data/prompts.json) or [download raw JSON](https://raw.githubusercontent.com/aiportraitprompts/awesome-ai-portrait-prompts/main/data/prompts.json). Missing metadata is null; supported_models is empty until compatibility is verified; suggested_models retains unverified editorial labels. Each entry includes its own license and source.
 
 ## Contribute
 
